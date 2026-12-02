@@ -1,0 +1,17 @@
+node_modules
+dist
+node_modules/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+.env.*
+!.env.example
+*credenciales*.json
+credenciales*.txt
+.kilo/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
